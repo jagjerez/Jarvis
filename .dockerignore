@@ -1,0 +1,12 @@
+node_modules
+.next
+coverage
+.git
+.superpowers
+.env
+.env.*
+!.env.example
+!.env.docker.example
+npm-debug.log*
+Dockerfile
+docker-compose*.yml
